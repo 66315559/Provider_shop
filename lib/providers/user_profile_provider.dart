@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 
 class UserProfileProvider extends ChangeNotifier {
-  String _username = 'Mostnito_66311353';
+  String _username = '66315559';
 
   String get username => _username;
 

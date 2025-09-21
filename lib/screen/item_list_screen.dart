@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:flutter_provider_shop/providers/item_provider.dart';
 import 'package:flutter_provider_shop/providers/user_profile_provider.dart';
-import 'package:flutter_provider_shop/screens/edit_item_screen.dart';
+import 'package:flutter_provider_shop/screen/edit_item_screen.dart';
 
 class ItemListScreen extends StatelessWidget {
   static const routeName = '/';
